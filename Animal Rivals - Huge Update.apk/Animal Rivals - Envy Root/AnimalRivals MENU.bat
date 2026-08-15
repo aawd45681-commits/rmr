@@ -1,0 +1,1 @@
+frida -U -l frida-il2cpp-bridge.js -l animalrivals.ts "Deadeye"
